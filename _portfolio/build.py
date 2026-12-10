@@ -43,7 +43,8 @@ def link(label, url):
 def tile(work):
     title = escape(work["title"])
     if cover := work.get("cover"):
-        art = f'<span class="tile-art"><img src="images/{escape(cover)}" alt="" loading="lazy"></span>'
+        art_class = "tile-art full" if work.get("coverFill") else "tile-art"
+        art = f'<span class="{art_class}"><img src="images/{escape(cover)}" alt="" loading="lazy"></span>'
     else:
         art = f'<span class="tile-art tile-type">{escape(work["method"])}</span>'
     citations = work.get("citations", "")
@@ -84,14 +85,13 @@ def record(work):
 
 intro = ("My first research question was why different force fields give the same molecule different shapes. "
          "Today I study how AI agents use evidence, make decisions, and remember.")
-ordered = sorted(WORKS, key=lambda w: (w['date'], w['title']))
-tiles = '\n'.join(tile(work) for work in ordered)
+tiles = '\n'.join(tile(work) for work in WORKS)
 body = f'''<main class="wrap portfolio-wrap">
 <div class="catalog-head"><div><p class="eyebrow">Jordan Ehrman</p><h1>Research portfolio</h1></div>
 <p class="intro">{escape(intro)}</p></div>
 <div class="catalog-tools"><p class="catalog-size">{len(WORKS)} projects</p>
 <label class="sort" hidden>Sort by <span class="select-wrap"><select id="sort">
-<option value="oldest">Earliest first</option><option value="recent">Newest first</option><option value="cited">Most cited</option>
+<option value="featured">Curated order</option><option value="oldest">Earliest first</option><option value="recent">Newest first</option><option value="cited">Most cited</option>
 </select></span></label></div>
 <p class="sr-only" aria-live="polite" id="sort-status"></p>
 <ul class="catalog-grid" aria-label="Research projects">{tiles}</ul>

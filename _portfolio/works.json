@@ -63,120 +63,94 @@
     }
   },
   {
-    "id": "breit",
-    "title": "Computing the Breit interaction",
-    "meta": "2022 · UW",
-    "date": "2022-08-12",
-    "category": "Relativistic algorithms",
-    "context": "Co-author · University of Washington, Li Group · 2022",
+    "id": "free-range-bot-farm",
+    "title": "Free Range Bot Farm",
+    "meta": "2026 · Agent memory",
+    "date": "2026-11-12",
+    "category": "Persistent multi-agent simulation",
+    "context": "Persistent-agent research prototype · November 2026 build",
     "summary": [
-      "The Breit interaction describes a relativistic correction to the interaction between electrons. We used the Pauli spinor basis to organize its computation and examined how the correction changes orbital energies in heavy elements."
+      "I built a simulated town where residents remember what they personally observed. Before each action, a resident recalls relevant episodes and intentions. The simulation checks the chosen action, applies it to the shared world, and records what each witness can carry into a later decision."
     ],
-    "cover": "breit-figure2.webp",
+    "links": [],
     "figures": [
       [
-        "breit-figure2.webp",
-        "Figure 2. Electron density of states for three actinyl ions, calculated with and without the Breit correction. Published under an exclusive license by AIP Publishing.",
-        "https://www.osti.gov/servlets/purl/1979122#page=7"
-      ]
-    ],
-    "citations": 33,
-    "links": [
-      [
-        "Read paper",
-        "https://doi.org/10.1063/5.0098828"
+        "free-range-commons.webp",
+        "Clover Meadow’s work board, patchwork commons, and river in the November build."
       ],
       [
-        "Open PDF",
-        "https://www.osti.gov/servlets/purl/1979122"
+        "free-range-garden-residents.webp",
+        "Pip and the other garden residents, with care indicators from the town observer."
       ]
     ],
-    "paper": {
-      "title": "Efficient evaluation of the Breit operator in the Pauli spinor basis",
-      "authors": "Shichao Sun, Jordan Ehrman, Qiming Sun, and Xiaosong Li",
-      "url": "https://doi.org/10.1063/5.0098828",
-      "citationUrl": "https://openalex.org/W4285392001",
-      "journal": "Journal of Chemical Physics 157, 064112 (2022)"
-    }
+    "cover": "free-range-clover-meadow-cover.webp",
+    "coverFill": true
   },
   {
-    "id": "scalar-breit",
-    "title": "Benchmarking gold chains",
-    "meta": "2023 · UW",
-    "date": "2023-05-04",
-    "category": "Model reduction",
-    "context": "Co-author · University of Washington, Li Group · 2023",
+    "id": "conversation-topology",
+    "title": "The shape of a meeting",
+    "meta": "2026 · Cloaked Agency",
+    "date": "2026-12-09",
+    "category": "Conversation topology",
+    "context": "With Dr. Alex Schering at Cloaked Agency · December 2026",
     "summary": [
-      "We separated the scalar part of the Breit interaction and tested what that simplification cost in accuracy. On chains of two to eight gold atoms, the real-valued calculation recovered 99.99% of the reference total energy at about a tenth of the computational cost. Breaking the error down by interaction exposed differences that the total alone concealed."
+      "Dr. Alex Schering and I study how conversations move between topics. I turn timestamped captions into a topic timeline, then fold the same sequence into a compact glyph so we can compare meetings side by side.",
+      "Both views show the same GitLab weekly. A return to an earlier topic can be followed in time on the graph and seen as a bend in the folded line."
     ],
-    "cover": "scalar-breit-figure2.webp",
-    "figures": [
-      [
-        "scalar-breit-figure1.webp",
-        "Figure 1. Relative computational cost and scaling as gold atoms are added to a chain. Published under an exclusive license by AIP Publishing.",
-        "https://www.osti.gov/servlets/purl/2419711#page=4"
-      ],
-      [
-        "scalar-breit-figure2.webp",
-        "Figure 2. Error in the individual interaction energies across gold chains. Published under an exclusive license by AIP Publishing.",
-        "https://doi.org/10.1063/5.0144359"
-      ]
-    ],
-    "citations": 24,
     "links": [
       [
-        "Read paper",
-        "https://doi.org/10.1063/5.0144359"
+        "Cloaked Agency",
+        "https://cloaked.agency/"
       ],
       [
-        "Open PDF",
-        "https://www.osti.gov/servlets/purl/2419711"
+        "Watch the source meeting",
+        "https://www.youtube.com/watch?v=xgZYYa-WVoc"
       ]
     ],
-    "paper": {
-      "title": "Scalar Breit interaction for molecular calculations",
-      "authors": "Shichao Sun, Jordan Ehrman, Tianyuan Zhang, Qiming Sun, Kenneth G. Dyall, and Xiaosong Li",
-      "url": "https://doi.org/10.1063/5.0144359",
-      "citationUrl": "https://openalex.org/W4368358736",
-      "journal": "Journal of Chemical Physics 158, 171101 (2023)"
-    }
+    "figures": [
+      [
+        "topology-paper-fold.svg",
+        "Paper Fold glyph for the GitLab Editor Extensions weekly of February 15, 2024."
+      ],
+      [
+        "topology-topic-timeline.webp",
+        "Topic timeline from the same weekly, covering 29 minutes and 29 seconds of retained captions."
+      ]
+    ],
+    "cover": "topology-paper-fold.svg"
   },
   {
-    "id": "spin-orbit",
-    "title": "Fitting spin–orbit splittings",
-    "meta": "2023 · UW",
-    "date": "2023-08-17",
-    "category": "Statistical calibration",
-    "context": "Equal first author with Ernesto Martinez-Baez · University of Washington, Li Group · 2023",
+    "id": "cultural-agents",
+    "title": "Chapman Cultural Intelligence Center",
+    "meta": "2026 · Chapman",
+    "date": "2026-09-29",
+    "category": "Cultural intelligence agents",
+    "context": "Lead developer · Chapman University · 2026",
     "summary": [
-      "We fitted a less expensive, one-electron model to spin–orbit splittings from four-component reference calculations. Comparing one universal fit with fits specific to periodic-table rows showed where error depended on the orbital family. We also tested seven elements outside the fitting set."
+      "As lead developer, I built and evaluated Giulia and Mei, conversational agents for questions about Italy and Japan. A router sends each question to a cultural or business specialist. Our evaluation design assigns 200 cases to each country agent and records the route, the sources retrieved, and the answer.",
+      "You can try Giulia’s Italian cultural and business agents on the public site. The engineering lab documents the two-country evaluation system."
     ],
-    "cover": "spin-orbit-figure1.webp",
-    "figures": [
-      [
-        "spin-orbit-figure1.webp",
-        "Figure 1. Error in orbital splittings for three parameter sets across the periodic table. © 2023 American Chemical Society.",
-        "https://par.nsf.gov/servlets/purl/10506551#page=3"
-      ]
-    ],
-    "citations": 46,
     "links": [
       [
-        "Read paper",
-        "https://doi.org/10.1021/acs.jctc.3c00479"
+        "Try Giulia for free",
+        "https://ehrmanj-chap.github.io/chapman-cultural-agents/"
       ],
       [
-        "Open PDF",
-        "https://par.nsf.gov/servlets/purl/10506551"
+        "Evaluation code",
+        "https://github.com/ehrmanj-chap/giulia-tester"
       ]
     ],
-    "paper": {
-      "title": "Improving One-Electron Exact-Two-Component Relativistic Methods with the Dirac–Coulomb–Breit-Parameterized Effective Spin–Orbit Coupling",
-      "authors": "Jordan Ehrman, Ernesto Martinez-Baez, Andrew J. Jenkins, and Xiaosong Li",
-      "url": "https://doi.org/10.1021/acs.jctc.3c00479",
-      "citationUrl": "https://openalex.org/W4385897355",
-      "journal": "Journal of Chemical Theory and Computation 19, 5785–5790 (2023)"
-    }
+    "figures": [
+      [
+        "cultural-agents-lab.webp",
+        "The Giulia and Mei research interface from the internal lab."
+      ],
+      [
+        "cultural-agents-routing.webp",
+        "Original routing and evaluation design. A September 29 run completed 46 cases before stopping."
+      ]
+    ],
+    "cover": "cultural-agents-portraits.webp"
   },
   {
     "id": "uranyl",
@@ -229,36 +203,203 @@
     }
   },
   {
-    "id": "conformer-sampling",
-    "title": "Sampling molecular conformers",
-    "meta": "2024 · UW",
-    "date": "2024-09",
-    "category": "Molecular dynamics",
-    "context": "Graduate research assistant · Tureček Group, University of Washington · February–September 2024",
+    "id": "solasterid",
+    "title": "Solasterid",
+    "meta": "2026 · Agent design",
+    "date": "2026-05-31",
+    "category": "Multi-agent systems",
+    "context": "Independent research prototype · May 2026 public source",
     "summary": [
-      "A molecule can adopt many three-dimensional shapes. I developed Python workflows for sampling those conformers from molecular dynamics, so we could explore geometries beyond a single optimized structure."
+      "I built Solasterid to explore how a group of agents might design its own working organization. Specialist roles review a proposal, committees reconcile their assessments, and the system retains the decisions for its next round. A human reviews proposed changes to the organization.",
+      "Run Studio in your browser with your own OpenAI or Anthropic API key. For a look inside an existing run, the public round-83 snapshot shows ten specialist roles and eight changes to the organization."
     ],
-    "links": [],
-    "method": "Molecular dynamics"
+    "links": [
+      [
+        "Open Solasterid Studio",
+        "https://jordanehrman4-sketch.github.io/solasterid.ai/"
+      ],
+      [
+        "Explore a saved architecture",
+        "https://github.com/jordanehrman4-sketch/solasterid.ai/blob/main/collected-architectures/2026-05-29/r83_1e2ad01e-3a0e-4492-8f5e-5c3771458160.json"
+      ],
+      [
+        "Project repository",
+        "https://github.com/jordanehrman4-sketch/solasterid.ai"
+      ]
+    ],
+    "figures": [
+      [
+        "solasterid-run.webp",
+        "Solasterid run anatomy, from the initial request through specialist review, committee deliberation and output."
+      ]
+    ],
+    "cover": "solasterid-run.webp"
   },
   {
-    "id": "salmon",
-    "title": "SALMON speech avatars",
-    "meta": "2025 · Chapman",
-    "date": "2025-11-03",
-    "category": "Prototype design",
-    "context": "Hersh Lab · Chapman University · November 2025",
+    "id": "threetrees",
+    "title": "ThreeTrees Music Explorer",
+    "meta": "2026 · Music history",
+    "date": "2026-04-09",
+    "category": "Data visualization",
+    "context": "Music history visualization prototype · April 2026",
     "summary": [
-      "I designed a workflow for turning a country-specific briefing into a spoken presentation. The language model drafts the script, then separate voice and avatar stages deliver it. The diagram records the design for this early cross-cultural communication prototype."
+      "I organized recorded-music descriptors into three lineages that can be read against the same time axis. The sonic view tracks how music sounds, the lyrical view tracks what happens in the words, and the structural view tracks how pieces are put together. Following one lineage at a time makes it easier to see where those histories diverge."
+    ],
+    "cover": "threetrees.webp",
+    "figures": [
+      [
+        "threetrees.webp",
+        "Original ThreeTrees prototype. The three descriptor lineages share an emergence-year axis from 1850 to 2026."
+      ]
+    ],
+    "links": []
+  },
+  {
+    "id": "critical-audio",
+    "title": "A critic that listens",
+    "meta": "2026 · Audio analysis",
+    "date": "2026-10",
+    "category": "Multimodal audio analysis",
+    "context": "Independent research prototype · October 2026",
+    "summary": [
+      "I processed a recording in overlapping ten-second windows and transcribed the lyrics separately. Aligning those two streams lets a critic point to what the recording sounded like at the moment a line was sung, then revisit the same passage when revising its interpretation."
     ],
     "links": [],
     "figures": [
       [
-        "salmon-workflow.webp",
-        "Original SALMON workflow sketch for a multilingual briefing and synthetic presenter."
+        "music-critic.webp",
+        "Opening slide from Music Critic Pipeline. Overlapping audio windows and a separate lyric transcription are aligned in time before the critic writes its review."
       ]
     ],
-    "cover": "salmon-workflow.webp"
+    "cover": "music-critic.webp"
+  },
+  {
+    "id": "spin-orbit",
+    "title": "Fitting spin–orbit splittings",
+    "meta": "2023 · UW",
+    "date": "2023-08-17",
+    "category": "Statistical calibration",
+    "context": "Equal first author with Ernesto Martinez-Baez · University of Washington, Li Group · 2023",
+    "summary": [
+      "We fitted a less expensive, one-electron model to spin–orbit splittings from four-component reference calculations. Comparing one universal fit with fits specific to periodic-table rows showed where error depended on the orbital family. We also tested seven elements outside the fitting set."
+    ],
+    "cover": "spin-orbit-figure1.webp",
+    "figures": [
+      [
+        "spin-orbit-figure1.webp",
+        "Figure 1. Error in orbital splittings for three parameter sets across the periodic table. © 2023 American Chemical Society.",
+        "https://par.nsf.gov/servlets/purl/10506551#page=3"
+      ]
+    ],
+    "citations": 46,
+    "links": [
+      [
+        "Read paper",
+        "https://doi.org/10.1021/acs.jctc.3c00479"
+      ],
+      [
+        "Open PDF",
+        "https://par.nsf.gov/servlets/purl/10506551"
+      ]
+    ],
+    "paper": {
+      "title": "Improving One-Electron Exact-Two-Component Relativistic Methods with the Dirac–Coulomb–Breit-Parameterized Effective Spin–Orbit Coupling",
+      "authors": "Jordan Ehrman, Ernesto Martinez-Baez, Andrew J. Jenkins, and Xiaosong Li",
+      "url": "https://doi.org/10.1021/acs.jctc.3c00479",
+      "citationUrl": "https://openalex.org/W4385897355",
+      "journal": "Journal of Chemical Theory and Computation 19, 5785–5790 (2023)"
+    }
+  },
+  {
+    "id": "convene",
+    "title": "Convene",
+    "meta": "2026 · Data engineering",
+    "date": "2026-11-30",
+    "category": "Event data and provenance",
+    "context": "Southern California business calendar · November 2026",
+    "summary": [
+      "I built a calendar that reconciles event listings from Southern California business organizations. It distinguishes where an organizer is based from where an event takes place, keeps source links with each listing, and lets visitors move between a calendar and a daily agenda."
+    ],
+    "links": [
+      [
+        "Open the calendar",
+        "https://convene-socal-agenda.kootlefoosh.chatgpt.site"
+      ]
+    ],
+    "figures": [
+      [
+        "convene-published-desktop.webp",
+        "Convene’s published Southern California agenda and organizer filters."
+      ]
+    ],
+    "cover": "convene-published-desktop.webp"
+  },
+  {
+    "id": "human-agent-loop",
+    "title": "Teaching the human–agent loop",
+    "meta": "2026 · AI Garage",
+    "date": "2026-09-23",
+    "category": "Teaching agentics",
+    "context": "Instructor · AI Garage, Chapman University · September 2026",
+    "summary": [
+      "As an AI Garage instructor at Chapman, I designed a browser-based lab around a $200 club lunch. Students revise their plan when more guests arrive, an item sells out, and pickup needs a person’s confirmation. Each change gives students a reason to update the plan or hand a decision back to a human."
+    ],
+    "links": [
+      [
+        "Open the lab",
+        "https://ehrmanj-chap.github.io/agentics_labs_lectures/"
+      ]
+    ],
+    "figures": [
+      [
+        "human-agent-loop.webp",
+        "The goal, state, action, update and stop conditions from my original AI Garage teaching deck.",
+        "https://github.com/ehrmanj-chap/agentics_labs_lectures/blob/main/downloads/Lab_1_Human_Agent_Loop.pptx"
+      ]
+    ],
+    "cover": "human-agent-loop.webp"
+  },
+  {
+    "id": "scalar-breit",
+    "title": "Benchmarking gold chains",
+    "meta": "2023 · UW",
+    "date": "2023-05-04",
+    "category": "Model reduction",
+    "context": "Co-author · University of Washington, Li Group · 2023",
+    "summary": [
+      "We separated the scalar part of the Breit interaction and tested what that simplification cost in accuracy. On chains of two to eight gold atoms, the real-valued calculation recovered 99.99% of the reference total energy at about a tenth of the computational cost. Breaking the error down by interaction exposed differences that the total alone concealed."
+    ],
+    "cover": "scalar-breit-figure2.webp",
+    "figures": [
+      [
+        "scalar-breit-figure1.webp",
+        "Figure 1. Relative computational cost and scaling as gold atoms are added to a chain. Published under an exclusive license by AIP Publishing.",
+        "https://www.osti.gov/servlets/purl/2419711#page=4"
+      ],
+      [
+        "scalar-breit-figure2.webp",
+        "Figure 2. Error in the individual interaction energies across gold chains. Published under an exclusive license by AIP Publishing.",
+        "https://doi.org/10.1063/5.0144359"
+      ]
+    ],
+    "citations": 24,
+    "links": [
+      [
+        "Read paper",
+        "https://doi.org/10.1063/5.0144359"
+      ],
+      [
+        "Open PDF",
+        "https://www.osti.gov/servlets/purl/2419711"
+      ]
+    ],
+    "paper": {
+      "title": "Scalar Breit interaction for molecular calculations",
+      "authors": "Shichao Sun, Jordan Ehrman, Tianyuan Zhang, Qiming Sun, Kenneth G. Dyall, and Xiaosong Li",
+      "url": "https://doi.org/10.1063/5.0144359",
+      "citationUrl": "https://openalex.org/W4368358736",
+      "journal": "Journal of Chemical Physics 158, 171101 (2023)"
+    }
   },
   {
     "id": "nectar",
@@ -284,6 +425,125 @@
       ]
     ],
     "cover": "nectar-semantic-clusters.webp"
+  },
+  {
+    "id": "breit",
+    "title": "Computing the Breit interaction",
+    "meta": "2022 · UW",
+    "date": "2022-08-12",
+    "category": "Relativistic algorithms",
+    "context": "Co-author · University of Washington, Li Group · 2022",
+    "summary": [
+      "The Breit interaction describes a relativistic correction to the interaction between electrons. We used the Pauli spinor basis to organize its computation and examined how the correction changes orbital energies in heavy elements."
+    ],
+    "cover": "breit-figure2.webp",
+    "figures": [
+      [
+        "breit-figure2.webp",
+        "Figure 2. Electron density of states for three actinyl ions, calculated with and without the Breit correction. Published under an exclusive license by AIP Publishing.",
+        "https://www.osti.gov/servlets/purl/1979122#page=7"
+      ]
+    ],
+    "citations": 33,
+    "links": [
+      [
+        "Read paper",
+        "https://doi.org/10.1063/5.0098828"
+      ],
+      [
+        "Open PDF",
+        "https://www.osti.gov/servlets/purl/1979122"
+      ]
+    ],
+    "paper": {
+      "title": "Efficient evaluation of the Breit operator in the Pauli spinor basis",
+      "authors": "Shichao Sun, Jordan Ehrman, Qiming Sun, and Xiaosong Li",
+      "url": "https://doi.org/10.1063/5.0098828",
+      "citationUrl": "https://openalex.org/W4285392001",
+      "journal": "Journal of Chemical Physics 157, 064112 (2022)"
+    }
+  },
+  {
+    "id": "museum-unchanged",
+    "title": "A Museum Unchanged",
+    "meta": "2026 · AI art collective",
+    "date": "2026-10-27",
+    "category": "International AI art collaboration",
+    "context": "A Museum Unchanged · International art collective",
+    "summary": [
+      "A Museum Unchanged is an international AI art collaboration. In Morocco & North Africa: Digital Tileworks, the collective explores zellij geometry across 72 digital works. Each work credits its collaborators, including the regional craft expertise behind it.",
+      "I developed an earlier image-making workflow for the museum. It combined artist profiles, visual traditions, and concepts into 11,700 candidate prompts, then compared the resulting images with their briefs to guide revision."
+    ],
+    "links": [
+      [
+        "Visit the museum",
+        "https://a-museum-unchanged.org/"
+      ],
+      [
+        "Explore Digital Tileworks",
+        "https://a-museum-unchanged.org/exhibit"
+      ]
+    ],
+    "figures": [
+      [
+        "museum-digital-tileworks.webp",
+        "Hands of the Craftsperson, from Digital Tileworks. Pattern architecture by Samira Bennani, with local expertise by Nadia Tazi.",
+        "https://a-museum-unchanged.org/exhibit?work=w2496-03"
+      ],
+      [
+        "museum-unchanged-workflow.webp",
+        "The museum’s earlier image-generation and critique workflow."
+      ],
+      [
+        "museum-unchanged-artwork.webp",
+        "The Marble Shrine of Memory, work 149 in the earlier prototype catalog."
+      ]
+    ],
+    "cover": "museum-digital-tileworks.webp"
+  },
+  {
+    "id": "salmon",
+    "title": "SALMON speech avatars",
+    "meta": "2025 · Chapman",
+    "date": "2025-11-03",
+    "category": "Prototype design",
+    "context": "With Hélène Blanchette · Chapman University · November 2025",
+    "summary": [
+      "Hélène Blanchette and I worked on a way to deliver country-specific briefings through speech avatars. I designed the workflow that takes a written briefing through script generation, voice synthesis, and delivery by a virtual presenter."
+    ],
+    "links": [],
+    "figures": [
+      [
+        "salmon-workflow.webp",
+        "Original SALMON workflow sketch for a multilingual briefing and synthetic presenter."
+      ]
+    ],
+    "cover": "salmon-workflow.webp"
+  },
+  {
+    "id": "bottlenose",
+    "title": "BOTTLENOSE",
+    "meta": "2026 · Chapman",
+    "date": "2026-03-09",
+    "category": "Game style transfer",
+    "context": "AI-assisted game prototyping · 2026",
+    "summary": [
+      "BOTTLENOSE is a simple style transfer prototype for text-based video games. I explored which parts of a game’s rhythm, rules, and progression could carry over into a new setting. In the linked Python adventure, a dolphin navigates a flooded research house in search of mashed potatoes."
+    ],
+    "cover": "bottlenose.webp",
+    "figures": [
+      [
+        "bottlenose.webp",
+        "Project artwork from the BOTTLENOSE game repository.",
+        "https://github.com/ehrmanj-chap/bus675_s26/tree/main/labs/LAB01_submission"
+      ]
+    ],
+    "links": [
+      [
+        "Python game and manual",
+        "https://github.com/ehrmanj-chap/bus675_s26/tree/main/labs/LAB01_submission"
+      ]
+    ]
   },
   {
     "id": "grocery-vision",
@@ -318,248 +578,5 @@
       ]
     ],
     "cover": "gradcam-000.webp"
-  },
-  {
-    "id": "solasterid",
-    "title": "Solasterid",
-    "meta": "2026 · Agent design",
-    "date": "2026-05-31",
-    "category": "Multi-agent systems",
-    "context": "Independent research prototype · May 2026 public source",
-    "summary": [
-      "I built Solasterid to explore how a group of agents might design its own working organization. Specialist roles review a proposal, committees reconcile their assessments, and the system retains the decisions for its next round. A human reviews proposed changes to the organization."
-    ],
-    "links": [
-      [
-        "Project repository",
-        "https://github.com/jordanehrman4-sketch/solasterid.ai"
-      ]
-    ],
-    "figures": [
-      [
-        "solasterid-run.webp",
-        "Solasterid run anatomy, from the initial request through specialist review, committee deliberation and output."
-      ]
-    ],
-    "cover": "solasterid-run.webp"
-  },
-  {
-    "id": "human-agent-loop",
-    "title": "Teaching the human–agent loop",
-    "meta": "2026 · Chapman",
-    "date": "2026-09-23",
-    "category": "Teaching agentics",
-    "context": "AI Garage · Chapman University · September 2026",
-    "summary": [
-      "I designed a browser-based lab around a $200 club lunch. Students revise their plan when more guests arrive, an item sells out, and pickup needs a person’s confirmation. The changing facts give them a concrete way to practice tracking state and deciding when to stop."
-    ],
-    "links": [
-      [
-        "Open the lab",
-        "https://ehrmanj-chap.github.io/agentics_labs_lectures/"
-      ]
-    ],
-    "figures": [
-      [
-        "human-agent-loop.webp",
-        "The goal, state, action, update and stop conditions from my original AI Garage teaching deck.",
-        "https://github.com/ehrmanj-chap/agentics_labs_lectures/blob/main/downloads/Lab_1_Human_Agent_Loop.pptx"
-      ]
-    ],
-    "cover": "human-agent-loop.webp"
-  },
-  {
-    "id": "cultural-agents",
-    "title": "Giulia and Mei",
-    "meta": "2026 · Chapman",
-    "date": "2026-09-29",
-    "category": "Cultural intelligence agents",
-    "context": "Lead developer · Chapman Cultural Intelligence Agents · 2026",
-    "summary": [
-      "I built and evaluated conversational agents for Italian and Japanese cultural and business questions. A router chooses the relevant specialist and source collection. The evaluation design assigns 200 cases to each country agent and records what was retrieved, which route ran, and what the user heard. The public Giulia interface and the two-agent evaluation lab are separate implementations."
-    ],
-    "links": [
-      [
-        "Visit the Giulia site",
-        "https://ehrmanj-chap.github.io/chapman-cultural-agents/"
-      ],
-      [
-        "Evaluation code",
-        "https://github.com/ehrmanj-chap/giulia-tester"
-      ]
-    ],
-    "figures": [
-      [
-        "cultural-agents-lab.webp",
-        "The Giulia and Mei research interface from the internal lab."
-      ],
-      [
-        "cultural-agents-routing.webp",
-        "Original routing and evaluation design. A September 29 run completed 46 cases before stopping."
-      ]
-    ],
-    "cover": "cultural-agents-lab.webp"
-  },
-  {
-    "id": "critical-audio",
-    "title": "A critic that listens",
-    "meta": "2026 · Audio analysis",
-    "date": "2026-10",
-    "category": "Multimodal audio analysis",
-    "context": "Independent research prototype · October 2026",
-    "summary": [
-      "I processed a recording in overlapping ten-second windows and transcribed the lyrics separately. Aligning those two streams lets a critic point to what the recording sounded like at the moment a line was sung, then revisit the same passage when revising its interpretation."
-    ],
-    "links": [],
-    "figures": [
-      [
-        "music-critic.webp",
-        "Original music-critic montage, from timing and acoustic evidence to interpretation."
-      ]
-    ],
-    "cover": "music-critic.webp"
-  },
-  {
-    "id": "museum-unchanged",
-    "title": "A Museum Unchanged",
-    "meta": "2026 · Generative art",
-    "date": "2026-10-27",
-    "category": "Multimodal generation and evaluation",
-    "context": "Independent project · October 2026 catalog",
-    "summary": [
-      "I combined 65 fictional artist profiles, 60 visual traditions, and three concepts per pairing into 11,700 candidate prompts. After generation, an image-description step records what actually appeared. A critic compares that evidence with the brief and informs the next revision."
-    ],
-    "links": [
-      [
-        "Visit the museum",
-        "https://a-museum-unchanged.netlify.app/"
-      ]
-    ],
-    "figures": [
-      [
-        "museum-unchanged-artwork.webp",
-        "The Marble Shrine of Memory, catalog work 149 in A Museum Unchanged."
-      ],
-      [
-        "museum-unchanged-workflow.webp",
-        "Original production diagram for reference selection, generation, critique and curation."
-      ]
-    ],
-    "cover": "museum-unchanged-artwork.webp"
-  },
-  {
-    "id": "free-range-bot-farm",
-    "title": "Free Range Bot Farm",
-    "meta": "2026 · Agent memory",
-    "date": "2026-10",
-    "category": "Persistent multi-agent simulation",
-    "context": "Research prototype · October 2026 design snapshot",
-    "summary": [
-      "I built a simulated town where residents remember what they personally observed. Before each action, a resident recalls relevant episodes and intentions. The simulation checks the chosen action, applies it to the shared world, and records what each witness can carry into a later decision."
-    ],
-    "links": [],
-    "figures": [
-      [
-        "free-range-bot-farm.webp",
-        "Map and interface design from the Free Range Bot Farm prototype."
-      ]
-    ],
-    "cover": "free-range-bot-farm.webp"
-  },
-  {
-    "id": "convene",
-    "title": "Convene",
-    "meta": "2026 · Data engineering",
-    "date": "2026-11-30",
-    "category": "Event data and provenance",
-    "context": "Southern California business calendar · November 2026",
-    "summary": [
-      "I built a calendar that reconciles event listings from Southern California business organizations. It distinguishes where an organizer is based from where an event takes place, keeps source links with each listing, and lets visitors move between a calendar and a daily agenda."
-    ],
-    "links": [
-      [
-        "Open the calendar",
-        "https://convene-socal-agenda.kootlefoosh.chatgpt.site"
-      ]
-    ],
-    "figures": [
-      [
-        "convene-published-desktop.webp",
-        "Convene’s published Southern California agenda and organizer filters."
-      ]
-    ],
-    "cover": "convene-published-desktop.webp"
-  },
-  {
-    "id": "conversation-topology",
-    "title": "The shape of a meeting",
-    "meta": "2026 · Chapman",
-    "date": "2026-12-09",
-    "category": "Conversation topology",
-    "context": "Chapman research project · December 2026",
-    "summary": [
-      "I turn timestamped meeting captions into a topic timeline, then compress the same sequence into a small folded-line glyph. The two views below describe the same public GitLab meeting. The timeline shows when the discussion changed subject or returned to an earlier one. The glyph makes that pattern small enough to compare across meetings."
-    ],
-    "links": [
-      [
-        "Watch the source meeting",
-        "https://www.youtube.com/watch?v=xgZYYa-WVoc"
-      ]
-    ],
-    "figures": [
-      [
-        "topology-paper-fold.svg",
-        "Paper Fold glyph for the GitLab Editor Extensions weekly of February 15, 2024."
-      ],
-      [
-        "topology-topic-timeline.webp",
-        "Topic timeline from the same weekly, covering 29 minutes and 29 seconds of retained captions."
-      ]
-    ],
-    "cover": "topology-paper-fold.svg"
-  },
-  {
-    "id": "bottlenose",
-    "title": "BOTTLENOSE",
-    "meta": "2026 · Chapman",
-    "date": "2026-03-09",
-    "category": "Simulation and game design",
-    "context": "Python course project · Chapman University · March 2026",
-    "summary": [
-      "You are a dolphin in a flooded research house. Somewhere in the house are the mashed potatoes you saw the researchers eating three days ago. I modeled the rooms, inventory, researchers and encounters as Python objects. Text commands change the world state, and probabilistic encounters determine whether you can get past a researcher."
-    ],
-    "cover": "bottlenose.webp",
-    "figures": [
-      [
-        "bottlenose.webp",
-        "Project artwork from the BOTTLENOSE game repository.",
-        "https://github.com/ehrmanj-chap/bus675_s26/tree/main/labs/LAB01_submission"
-      ]
-    ],
-    "links": [
-      [
-        "Game source and manual",
-        "https://github.com/ehrmanj-chap/bus675_s26/tree/main/labs/LAB01_submission"
-      ]
-    ]
-  },
-  {
-    "id": "threetrees",
-    "title": "ThreeTrees Music Explorer",
-    "meta": "2026 · Music history",
-    "date": "2026-04-09",
-    "category": "Data visualization",
-    "context": "Music history visualization prototype · April 2026",
-    "summary": [
-      "I organized recorded-music descriptors into three lineages that can be read against the same time axis. The sonic view tracks how music sounds, the lyrical view tracks what happens in the words, and the structural view tracks how pieces are put together. Following one lineage at a time makes it easier to see where those histories diverge."
-    ],
-    "cover": "threetrees.webp",
-    "figures": [
-      [
-        "threetrees.webp",
-        "Original ThreeTrees prototype. The three descriptor lineages share an emergence-year axis from 1850 to 2026."
-      ]
-    ],
-    "links": []
   }
 ]

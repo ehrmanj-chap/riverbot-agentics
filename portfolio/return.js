@@ -1,5 +1,5 @@
 const sort = new URL(location.href).searchParams.get('sort');
-if (['recent', 'cited'].includes(sort)) {
+if (['oldest', 'recent', 'cited'].includes(sort)) {
   const back = document.querySelector('[data-return]');
   const url = new URL(back.href);
   url.searchParams.set('sort', sort);

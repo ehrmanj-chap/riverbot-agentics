@@ -25,6 +25,6 @@ The site should publish at:
 ## Research portfolio
 
 The portfolio uses static project pages and ordinary links. Edit the project records
-in `_portfolio/works.json`, place figures in `portfolio/images/`, then run
+in `_portfolio/works.json` in their curated display order, place figures in `portfolio/images/`, then run
 `python3 _portfolio/build.py` and commit the generated HTML. The generator reuses
 the homepage header and footer. The citation values are dated OpenAlex snapshots.
