@@ -229,11 +229,16 @@
     ],
     "figures": [
       [
+        "solasterid-round-four.webp",
+        "Solasterid Studio in round 4. The starfish has 13 specialist arms and two committees."
+      ],
+      [
         "solasterid-run.webp",
         "Solasterid run anatomy, from the initial request through specialist review, committee deliberation and output."
       ]
     ],
-    "cover": "solasterid-run.webp"
+    "cover": "solasterid-round-four.webp",
+    "coverFill": true
   },
   {
     "id": "threetrees",
