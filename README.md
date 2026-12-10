@@ -21,3 +21,10 @@ The site should publish at:
 
 - `index.html` — site content and structure
 - `styles.css` — responsive styling
+
+## Research portfolio
+
+The portfolio uses static project pages and ordinary links. Edit the project records
+in `_portfolio/works.json`, place figures in `portfolio/images/`, then run
+`python3 _portfolio/build.py` and commit the generated HTML. The generator reuses
+the homepage header and footer. The citation values are dated OpenAlex snapshots.
